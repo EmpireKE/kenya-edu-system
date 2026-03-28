@@ -1,0 +1,33 @@
+@media print {
+  body {
+    background: white !important;
+  }
+  .lg\:ml-64 {
+    margin-left: 0 !important;
+  }
+  header, nav, button, .lg\:hidden {
+    display: none !important;
+  }
+  .p-4, .lg\:p-8 {
+    padding: 0 !important;
+  }
+  .max-w-4xl {
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+  .shadow-xl {
+    box-shadow: none !important;
+  }
+  .rounded-sm {
+    border-radius: 0 !important;
+  }
+  .bg-gray-50 {
+    background: transparent !important;
+  }
+  .print\:shadow-none {
+    box-shadow: none !important;
+  }
+  .print\:border-none {
+    border: none !important;
+  }
+}
